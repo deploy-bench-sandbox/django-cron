@@ -1,0 +1,22 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles</title>
+<link rel="stylesheet" href="{% static 'articles/site.css' %}">
+</head>
+<body>
+<h1>Articles</h1>
+{% for article in articles %}
+<article>
+<h2>{{ article.title }}</h2>
+<time datetime="{{ article.published_at.isoformat }}">{{ article.published_at|date:"Y-m-d H:i" }}</time>
+<p>{{ article.body|linebreaksbr }}</p>
+</article>
+{% empty %}
+<p>No articles yet. Add some in the admin.</p>
+{% endfor %}
+</body>
+</html>

@@ -1,0 +1,10 @@
+asgiref==3.13.0
+dj-database-url==3.1.2
+django==6.1.4
+gunicorn==27.0.1
+psycopg==3.3.9
+psycopg-binary==3.3.9 ; implementation_name != 'pypy'
+sqlparse==0.6.1
+typing-extensions==4.16.0 ; python_full_version < '3.13'
+tzdata==2026.6 ; sys_platform == 'win32'
+whitenoise==6.12.0

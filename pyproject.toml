@@ -1,0 +1,11 @@
+[project]
+name = "django-cron"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "dj-database-url>=3.1.2",
+    "django>=6.1.4",
+    "gunicorn>=27.0.1",
+    "psycopg[binary]>=3.3.9",
+    "whitenoise>=6.12.0",
+]
